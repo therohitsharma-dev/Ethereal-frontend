@@ -1,0 +1,17 @@
+/*
+Theme Name: Ethereal Spa
+Theme URI: https://example.com/ethereal-spa
+Author: Your Name
+Author URI: https://example.com
+Description: A custom WordPress theme for Ethereal Wellness & Spa, designed for Elementor compatibility.
+Version: 1.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Tags: health, spa, wellness, elementor-friendly
+Text Domain: ethereal-spa
+*/
+
+/* 
+ * Imports main styles 
+ */
+@import url('assets/css/main.css');
